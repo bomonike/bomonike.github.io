@@ -1,7 +1,7 @@
 ---
 layout: post
-date: "2026-11-10"
-lastchange: "v114 OMR @acronyms.md"
+date: "2026-12-01"
+lastchange: "v115 SAMD @acronyms.md"
 url: https://bomonike.github.io/acronyms
 file: "acronyms"
 title: "Acronyms"
@@ -49,7 +49,7 @@ In his book The Upside of Irrationality, the Duke University behavioral scientis
 *	ADAS	=	Advanced Driver Assistance Systems
 *	ADF	=	Azure Data Factory (part of Microsoft Fabric)
 *	ADLS	=	Azure Data Lake Storage (Microsoft cloud Fabric storage)
-*	ADR	=	Architectual Decision Record
+*	ADR	=	Architectual Decision Record (https://adr.github.io/)
 *	AEAD	=	Authenticated Encryption with Associated Data	(cipher used in TLS)
 *	AES	=	Advanced Encryption Standard	(symmetric encryption algorithm)
 * AFAIK	=	As Far As I Know (internet slang)
@@ -399,6 +399,7 @@ In his book The Upside of Irrationality, the Duke University behavioral scientis
 *	DRI	=	Directly Responsible Individual	(Coined by Apple for the person to make sure that a task is completed)
 *	DPP = Digital Product Passport (a <a target="_blank" href="https://www.protokol.com/insights/what-is-the-ecodesign-for-sustainable-products-regulation-espr/">blockchain</a> to collect and share product sustainability, environmental, and recyclability attributes from raw material sourcing and manufacturing process to end-of-life disposal)
 *	DRP	=	Disaster Recovery Plan	(to transition from alternative business processes back to regular processes.)
+* DRS = Decision Review System
 *	DRPO	=	Defense Research & Development Organization
 *	DRY	=	Don't Repeat Yourself
 *	DRDoS	=	Distributed Reflection Denial-of-Service
@@ -1209,6 +1210,7 @@ In his book The Upside of Irrationality, the Duke University behavioral scientis
 *	SaaS	=	Software as a Service
 *	SAIF	=	Secure AI Framework (Google)
 * SAM	=	Serverless Application Model (Amazon CLI)
+* SAMD = Software As a Medical Device
 *	SAML	=	Security Assertion Markup Language	(XML-based standard for authentication and authorization)
 * SAN	=	Storage Area Network
 *	SAP	=	Systems Applications and Product	(large German ERP software company)
