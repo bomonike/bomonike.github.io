@@ -1,7 +1,7 @@
 ---
 layout: post
-date: "2026-12-01"
-lastchange: "v115 SAMD @acronyms.md"
+date: "2026-12-03"
+lastchange: "v116 FIPPs @acronyms.md"
 url: https://bomonike.github.io/acronyms
 file: "acronyms"
 title: "Acronyms"
@@ -521,6 +521,7 @@ In his book The Upside of Irrationality, the Duke University behavioral scientis
 * FHS = Filesystem Hierarchy Standard (directory structure of Linux distributions)
 *	FIDO2	=	Fast IDentity Online	(Spec for web authorization using devices with PKI instead of passwords)
 *	FIFO	=	First In - First Out
+* FIPPs = Fair Information Practice Principles - to protect individual privacy
 *	FIM	=	Federated Identity Management
 *	FIM	=	File Integrity Monitoring	(for Intrusion Detection)
 *	FinFET	=	Fin (as in fish) FET
