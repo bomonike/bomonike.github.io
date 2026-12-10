@@ -1,6 +1,6 @@
 ---
-date: "2026-10-08"
-lastchange: "v009 no NOAH for MT @ham-radio.md"
+date: "2026-12-09"
+lastchange: "v011 video @ham-radio.md"
 url: "https://bomonike.github.io/ham-radio"
 file: "ham-radio"
 title: "Ham Radio"
@@ -9,9 +9,8 @@ created: "2024-05-14"
 
 <a target="_blank" href="https://bomonike.github.io/ham-radio"><img align="right" width="100" height="100" alt="ham-radio.png" src="https://github.com/bomonike/bomonike.github.io/blob/master/images/ham-radio.png?raw=true" />
 
-I'm licensed as KK7UFL.
+I'm licensed Technician as KK7UFL.
 
-But "who are you and why should I help you?"
 
 ## Why?
 
@@ -66,11 +65,17 @@ It's <a target="_blank" href="https://www.instructables.com/How-to-program-a-Yae
    * 162.475 MHz
    * 162.500 MHz
    * 162.525 MHz
-   * 162.550 MHz on 1,000 watts in SF bay. Billings (Station WXL27)
+   * 162.550 MHz on 1,000 watts in SF bay. <a target="_blank" href="https://tunein.com/radio/NOAA-Weather-Radio-16255-s38257/">Billings, MT (Station WXL27 SAME 030111)</a>
    <br /><br />
    QUESTION: Why no NOAA in Montana?
 
-There is no station for all of MT at <a target="_blank" href="https://www.weatherusa.net/radio">https://www.weatherusa.net/radio</a>.
+NWR (National Weather Radio) SAME (Specific Area Message Encoding) receiver <a target="_blank" href="https://www.weather.gov/nwr/eventcodes">codes</a>
+
+QUESTION: There is no station for all of MT at <a target="_blank" href="https://www.weatherusa.net/radio">https://www.weatherusa.net/radio</a>?
+
+<a target="_blank" href="https://www.youtube.com/watch?v=LiX0OTEtB9I">VIDEO</a>
+The US Radio Act of 1912 required licensing for use of 200 m which military and commercial users considered worthless.
+Licensed ham radio operators in the U.S. number somewhere between 700,000 and 750,000, and the Dayton Hamvention drew close to 37,000 people in 2025. 
 
 The FCC (Federal Communications Commission) in the US, and its equivalent in each country (except Yemen and North Korea) have rules on how its citizens can use the airwaves.
 
@@ -223,8 +228,8 @@ An <strong>antenna analyzer</strong> measures whether an antenna is resonant at 
 ## Modes of modulation
 FCC Rule §2.201 on emission types:
 * CW (Continuous Wave) = Morse Code - generally on the low side of a band, using just 150 Hz of  bandwidth
-* AM (Amplitude Modulation) upper SSB (Single Side Band) at 2.4 kHz 28.3 - 28.5 MHz (yellow on the chart). 3 Khz without carrier for long range 10 meter
-* FM (Frequency Modulation) uses 10-15 kHz bandwidth (2 meters+) vertical polarization. One signal
+* AM (Amplitude Modulation) upper SSB (Single Side Band) at 2.4 kHz 28.3 - 28.5 MHz (yellow on the chart). 3 Khz without carrier for long range 10 meter.
+* FM (Frequency Modulation) uses 10-15 kHz bandwidth (2 meters+) vertical polarization. One signal. FM Broadcasts at 59-108 MHz in 100 kHz/step.
 * PM (Phase Modulation) created by connecting a reactance modulator to a transmitter RF amplier stage.
 * FSK (Frequency Shift Keying) is direct digital modulation of oscillation
 * FT8 (FSK with 8-tones)
@@ -234,10 +239,10 @@ FCC Rule §2.201 on emission types:
 
 ## Space station
 
-No music can be transmitted by ham operators except to the International Space Station (ISS).
+ham operators are allowed to transmit music only to the International Space Station (ISS).
 
 Citizen ham radio operators with the right hobbyist equipment can eavesdrop (without a license) on astronauts speaking from space:
-    * the International Space Station (ISS) Dial <strong>145.800 MHz FM</strong>. Doppler shift (±3.5 kHz) happens fast, so program memories like 145.795, 145.800, 145.805 MHz and step through during approach/overhead. Check AMSAT status for voice repeater or SSTV. Use N2YO.com to spot TheStation.nasa.gov shows visible ones.
+    * the International Space Station (ISS) Dial <strong>145.800 MHz FM</strong>. Doppler shift (±3.5 kHz) happens fast, so program memories like 145.795, 145.800, 145.805 MHz and step through during approach/overhead. Check AMSAT status for voice repeater or SSTV. Use <a target="_blank" href="https://n2yo.com/">N2YO.com</a> to spot <a target="_blank" href="https://TheStation.nasa.gov">TheStation.nasa.gov</a> shows visible ones.
     * China's Tiangong space station callsign is <strong>BJ1SO</strong> at 145.800 MHz (VHF band).
 A license is needed to transmit (not listen). There are also private channels used by the military and space agency for official operations are heavily encrypted which citizens cannot listen.
 
@@ -1134,6 +1139,10 @@ https://www.hamradio.com/detail.cfm
 
 
 ## References
+
+https://www.eastcoastreflector.com/welcome-to-ecr/
+East Coast Reflector provides amateur radio operators with a convergence of platforms where users of systems across the US and around the world.
+such as AllStar, IRLP, D-Star, DMR, Yaesu System Fusion, EchoLink, Hamshack Hotline, and Hams Weekly get togethers.
 
 https://www.cisa.gov/safecom/field-operations-guides
 
