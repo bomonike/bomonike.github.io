@@ -1,7 +1,7 @@
 ---
 layout: post
-date: "2026-11-25"
-lastchange: "v038 territories @museums-roadtrip-usa.md"
+date: "2026-12-14"
+lastchange: "v039 oregon trail @museums-roadtrip-usa.md"
 url: "https://bomonike.github.io/museums-roadtrip-usa"
 file: "museums-roadtrip-usa"
 title: "Museums Roadtrip USA"
@@ -1847,7 +1847,7 @@ Amtrak's Empire Builder train</a> between Chicago to Seattle and Portland takes 
 
 ### Lewis and Clark Trail Westward Ho
 
-The <a target="_blank" href="https://lewisandclark.org/learn/story.php">Lewis and Clark</a> Expedition of 1804 to 1806 is an 8,000-mile trip to the Pacific (Portland, Oregon) returned with maps and scientific specimens for President Thomas Jefferson.
+The <a target="_blank" href="https://lewisandclark.org/learn/story.php">Lewis and Clark</a> Expedition of 1804 to 1806 is an 8,000-mile trip to the Pacific (Portland, Oregon), returning with maps and scientific specimens for President Thomas Jefferson.
 
 The <a target="_blank" href="https://lewisandclark.org/wiki/index.php?title=Main_Page">Lewis and Clark Trail</a> today is a set of hiking trails. "Wm Clark" carved "July 25, 1806" <a target="_blank" href="https://lewis-clark.org/the-trail/clark-on-the-yellowstone/trail-graffiti/">on "Pompey's Pillar" 30m miles East of Billings, Montana</a>.
 
@@ -1867,6 +1867,7 @@ was established during the 1830s by mountain men in their fur trade, before moto
 <a target="_blank" href="https://en.wikipedia.org/wiki/Oregon_Trail">
 <img alt="Oregon Trail Topo map NASA" width="500" height="310" src="https://cloud.githubusercontent.com/assets/300046/14081576/a8c6f05a-f4c8-11e5-92d6-61cbf9b8ce0e.jpg"></a>
 
+An estimated 350,000 people traveled the Oregon Trail and similar overland routes between the early 1840s and the completion of the transcontinental railroad in 1869. Historians estimate that at least 20,000 of them died along the way, making the route what the National Park Service has called “the nation’s longest graveyard.” While estimates vary, as many as one in every 10 travelers never reached their destination. Pioneers fell victim to all kinds of peril, but most often disease, accidents, and the unforgiving realities of spending several months crossing nearly 2,000 miles of wilderness.
 
 The trail begins from St. Louis and Independence, Missouri through Kansas and Nebraska to <a target="_blank" href="https://www.nps.gov/fola/index.htm">Fort Laramie, Wyoming (1834-1890)</a>.
 It then goes through Boise, Idaho to Portland, Oregon.
@@ -1876,6 +1877,8 @@ A map of the trail in 1907:
 <img alt="Oregon Trail 1907" width="1595" height="561" src="https://cloud.githubusercontent.com/assets/300046/14081352/93a3a5fc-f4c7-11e5-8b37-e37be9d713a0.jpg"></a>
 
 
+
+Sent from MetroMail
 <a name="KS"></a>
 
 > <strong> Kansas </strong>
