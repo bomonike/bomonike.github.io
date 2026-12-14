@@ -1,7 +1,7 @@
 ---
 layout: post
-date: "2026-06-09"
-lastchange: "26-06-09 v047 yahoo @weather-info.md"
+date: "2026-12-14"
+lastchange: "v048 NextGen @weather-info.md"
 url: "https://bomonike.github.io/weather-info"
 file: "weather-info"
 title: "Weather information"
@@ -15,6 +15,140 @@ created: "2023-04-03"
 
 <em>Click "OVERVIEW" to minimize the Index</em>
 
+* <a href="#METAR">METAR, TAF</a>, and ADU for each airport terminal code:
+   * <a href="#Alexa">Alexa voice</a> for full sentences about airport code in a NATO alphabet
+   * For compressed responses: <a href="#SMS">SMS</a> and website 1800WXBRIEF.com
+* <a href="#WeatherStations">Individual Weather Stations</a>
+* <a href="#InternetWeather">Internet Weather</a>
+* <a href="#AviationWeather">Aviation Weather</a>
+
+<hr />
+
+<a id="METAR"></a>
+
+## METAR & TAF
+
+weather information around each airport terminal can be obtained several ways.
+
+An example of an expanded METAR notification for an airport terminal:
+
+   <ul>Current conditions at KBIL, issued Nov 13 at 0353Z. Wind from 240° at 11 knots, 10 statute miles visibility, Scattered Clouds at 25,000 feet, Temperature 12°C, Dewpoint -1°C, Altimeter is 29.92. Remarks: automated station with precipitation discriminator sea level pressure 1012.9 hectopascals hourly temp 11.7°C dewpoint -0.6°C $ 358782</ul>
+
+An example of a TAF notification for an airport:
+
+   <ul>Terminal Forecast for KBIL, Issued Nov 12 at 2324Z, valid from Nov 13 at 0000Z until Nov 14 at 0000Z, 
+   Wind from 230° at 10 knots, greater than 6 statute miles visibility, 
+   Scattered Clouds at 25,000 feet, 
+   Thursday, November 12 2026, 9:48 PM.</ul>
+
+REMEMBER: "Z" in times refers to "Zulu" time zone at Greenwich, England where Daylight Savings (Summer Time) never happens.
+
+### Phone call
+
+6. <a target="_blank" href="https://www.1800wxbrief.com/Website/newAccount">Setup a pilot profile</a> at <a target="_blank" href="https://www.1800wxbrief.com">1800wxbrief.com</a> account so it can lookup updates for your flight plan.
+
+1. Call 1-800-WX-BRIEF for METAR, TAF (Terminal Forecasts), and TFRs associated with an already filed flight plan. Aviation Forecast Discussions (AFDs) about weather conditions at an airport.
+
+
+<a id="Alexa"></a>
+
+### Alexa voice
+
+There is an <a target="_blank" href="https://www.1800wxbrief.com/Website/#!/news/134">Alexa skill</a>
+
+1. Invoke the app from Leidos Flight Service with:
+
+   "Alexa, open Flight Service"
+
+2. <a target="_blank" href="https://www.amazon.com/Phonetic-Alphabet-Letters-Linguistics-Ceramic/dp/B0FY4KPRGM/"><img align="right" alt="nato-mug.avif" width="200" src="https://res.cloudinary.com/dcajqrroq/image/upload/v1794616777/nato-mug_t42qf9.avif">Lookup each letter's NATO alphabet pronounciation for the airport code to verbally utter the command using NATO alphabet codes.
+
+3. For the Denver (DEN airport in NATO alphabet) say: 
+   
+   "Give me the METAR for Delta Echo November" 
+
+4. Say "What's the TAF at Bravo India Lima" (BIL airport in NATO alphabet)   
+
+5. For the reasoning behind the TAF, setup a new adverse conditions associated account.
+
+6. <a target="_blank" href="https://www.1800wxbrief.com/Website/newAccount">Setup a pilot profile</a> at <a target="_blank" href="https://www.1800wxbrief.com">1800wxbrief.com</a> account so it can lookup updates for your flight plan:
+
+   "Adverse Condition Update" 
+
+   ACU phone number does not match a pilot profile.
+
+   ???
+
+   The same information returned is also reported in a <strong>compact</strong> format on other systems.
+
+
+
+   ### SMS Tex
+
+   METAR and TAF are also reported by SMS text and website at
+   https://www.1800wxbrief.com/Website/#!/sms-text-message-service
+
+1. For SMS reply, type "Help" to short code 358-782 (FLTSVC)
+   https://www.1800wxbrief.com/Website/mobileweb/#/help-feedback
+   Canadian phone number or Iridium-based satellite phone, 855-934-0038 
+
+1. For the latest METAR for Baltimore Washington International Airport, 
+
+   text "METAR BWI" 
+  
+1. Text "TAF BWI" for the latest TAF for Baltimore Washington International Airport.
+
+1. Text "MT BIL PT" for both the latest METAR and TAF for BIL Airport in plain text:
+
+
+### Website
+
+<a id="METAR"></a>
+
+METAR (Meteorological Terminal Air Reports) report actual conditions at Denver International Airport, nicknamed "Mile High Airport" because it sits at an elevation of roughly 5,430 feet above MSL (Mean Sea Level). MSL is used in Barometric altimeters, Echo Tops, area forecasts, winds aloft, mountain elevations.
+
+When radio altimates are used in METAR reports of a cloud ceiling at 2,000 feet AGL (Above Ground Level), those clouds are actually sitting at 7,430 feet MSL (5,430 ft ground elevation + 2,000 ft cloud height). Drone flight are limited to 400 ft AGL.
+
+<tt>KDEN 120753Z 28014G22KT 10SM FEW060 SCT120 04/M06 A3012 RMK AO2 SLP201</tt>
+
+| Code | Meaning | Plain English |
+| KDEN | Station Identifier | Denver International Airport (ICAO code) |
+| 120753Z | Date & Time | 12th day of the month at 07:53 UTC (Zulu time) |
+| 28014G22KT | Wind | From 280° (West) at 14 knots, gusting to 22 knots |
+| 10SM | Visibility | 10 statute miles |
+| FEW060 SCT120 | Sky Condition | Few clouds at 6,000 ft AGL; Scattered clouds at 12,000 ft AGL |
+| 04/M06 | Temp / Dew Point | Temperature is 4°C; Dew point is -6°C ("M" = Minus) |
+| A3012 | Altimeter Setting | Barometric pressure is 30.12 inches of mercury (inHg) |
+| RMK AO2... | Remarks | Automated station with precipitation sensor; Sea-level pressure 1020.1 hPa |
+
+<a id="TAF"></a>
+
+TAFs (Terminal Aerodrome Forecasts) are issued by the National Weather Service (NWS) 4 times a day to predict the future of 5-statute-mile radius around an airport's runway complex. 
+TAFs provide Change Indicators over the 24-to-30-hour window: time-based markers to show when weather conditions are expected to shift.
+
+Unlike METR, standard civilian TAFs do not include temperature, dew point, or barometric pressure:
+
+<tt>KDEN 121120Z 1212/1318 27012KT P6SM SCT080 
+FM121900 31018G28KT P6SM BKN050
+TEMPO 1221/1301 3SM -SHSN BKN025 </tt>
+
+| Code | Meaning | Plain English |
+| KDEN | Station Identifier | Denver International Airport |
+| 121120Z | Issuance Time | Issued on the 12th day at 11:20 UTC |
+| 1212/1318 | Valid Period | Valid from the 12th at 12:00Z to the 13th at 18:00Z (30 hours) |
+| 27012KT P6SM SCT080 | Initial Forecast | Wind 270° at 12 knots; visibility Plus 6 statute miles (>6 SM); scattered clouds at 8,000 ft AGL (Above Ground Level) |
+| FM121900... | Change Group | From the 12th at 19:00Z, wind shifts to 310° at 18 knots gusting to 28 knots, broken ceiling at 5,000 ft |
+| TEMPO 1221/1301... | Temporary Group | Between 21:00Z and 01:00Z, temporary drops to 3 miles visibility in light snow showers (-SHSN) with a broken ceiling at 2,500 ft |
+
+
+
+https://fpaw.aero/sites/default/files/286/fpaw-awea10272026.pdf
+https://www.weatherenterprise.org/
+Weather Enterprises
+
+<a id="WeatherStations"></a>
+
+## Individual Weather Stations
+
 When a local weather station is installed, it needs <strong>primary and backup power</strong> and additional collector devices such as measurement of solar radiation.
 Ambient Weather devices have channels 1-8 to which Arduino or Raspberry Pi DIY can be added locally. <strong>MAC</strong> addresses are used to <strong>configure</strong> internet
 to the Ambient Weather Network service which displays a website.
@@ -22,6 +156,7 @@ There is also local <strong>dashboard</strong> from a <a href="#HomeAssistant">H
 In a similar way, external websites display what Inductive Ignition, Palantir, and other enterprise-scale systems built with industrial-strength  <a href="#weather-prediction">forecasting algorithms</a> and a wide set of <strong>alerts</strong>. 
 When alerts are sent to your local <strong>Listener</strong> service can <strong>trigger</strong> actuators to take physical action.
 
+<a id="InternetWeather"></a>
 
 ## Internet Weather
 
@@ -534,6 +669,116 @@ allows programmers to use RESTful interactions in applications.
 
    https://ambientweather.docs.apiary.io/# is generated from
    https://github.com/ambient-weather/api-docs
+
+
+
+<a id="AviationWeather"></a>
+
+## Aviation Weather AIM 7-1-2
+
+GA (General Aviation) pilots receive weather data in several siloed systems:
+
+1. <a target="_blank" href="https://www.weather.gov/">weather.gov</a> by the National Weather Service (NWS).
+
+1. Aircraft pilots receive <a target="_blank" href="https://www.faa.gov/sites/faa.gov/files/data_research/research/med_humanfacs/oamtechreports/AM93-20.pdf">ATC (Air Traffic Control) Voice</a> with Direct Tower Radio to receive immediate, life-critical wind shear & microburst alerts.
+
+1. All IFR/Towered Traffic	get VHF Voice / ACARS (Airline Communications and Reporting System) Text <a target="_blank" href="https://simpleflying.com/atis-weather-information-guide/">ATIS</a> / <a target="_blank" href="https://www.learn-atc.com/wiki/d-atis">D-ATIS</a> (Automatic Terminal Information Service) providing routine airport weather & active runways.
+
+1. Airlines & Business Jets get ACARS (Airline Communications and Reporting System) Text Data Link containing automated <a href="#ITWS">ITWS</a> storm & microburst text summaries.
+
+1. General Aviation / EFBs	() <a target="_blank" href="https://www.faa.gov/air_traffic/technology/adsb/pilot">FIS-B</a> (ADS-B) Ground-to-Air Radio Free graphical radar, METARs, TAFs, and lightning.
+
+1. GA, Corporate & Airlines can receive Satellite Data Link from <strong>XM Satellite</strong> of continuous radar & weather at any altitude.
+
+Additionally, <a target="_blank" href="https://tfr.faa.gov/tfr2/list.html">Temporary Flight Restrictions (TFRs)</a> and updates to <a target="_blank" href="https://notams.aim.faa.gov/notamSearch/">Notices to Airmen (NOTAMs)</a> at https://apis.io/apis/faa/faa-notam-api/ 
+https://aviationweather.gov/gfa/#afd
+
+1. Also, hear Also get : Get additional insight into the weather patterns and forecast reasoning for an area. 
+
+
+<a id="ITWS"></a>
+<a target="_blank" href="https://www.ll.mit.edu/sites/default/files/publication/doc/integrated-terminal-weather-system-(itws)-evans-ja-7203.pdf">ITWS</a> = <a target="_blank" href="https://www.faa.gov/air_traffic/technology/itws">Integrated Terminal Weather System</a> - a fully automated computer system deployed at FAA's major U.S. airports. It's described sensor-fusion because it merges data from multiple radars, ground sensors, and aircraft into a single, easy-to-read weather display for air traffic controllers and airlines. The radars: 
+* surface stations (ASOS/AWOS)
+* Terminal Doppler Weather Radar (TDWR)
+* Low-Level Wind Shear Alert Systems (LLWAS)
+* NEXRAD weather radar
+* GOES satellite 
+* Canadian radars
+
+* Airport Surveillance Radar (ASR-9), 
+* lightning networks, 
+* sensors aboard commercial aircraft flying nearby.
+
+
+<a id="NextGen"></a>
+
+## NextGen
+
+In 2007 the FAA began work on its <a target="_blank" href="https://en.wikipedia.org/wiki/Next_Generation_Air_Transportation_System">plan of improvements in the "NextGen" project</a>, for completion by 2030. Its "gate-to-gate" scope include <a target="_blank" href="https://bomonike.github.io/weather-info">weather data</a>.
+
+The current NEXRAD (__) network is approaching its end of its design life in the early 2030s.
+
+In the NextGen Weather Program:
+<a target="_blank" href="https://www.faa.gov/nextgen/NextGen-Final-Report-2025.pdf">Common Support Services – Weather (CSS-Wx)</a> aims to be the single provider of weather data within the NAS (National Airspace System) from NOAA, NWP (<a target="_blank" href="https://www.faa.gov/nextgen/programs/weather/nwp">NextGen Weather Processor</a>) via common Web Services for weather, using international data access and data format standards. 
+
+   * NWP provides real-time weather radar information (e.g., ERAM) which identifies aviation safety hazards and translates weather information needed to predict route blockage and airspace capacity constraints up to 8 hours in advance, extend a loop of past radar detections into the future
+   • Convective Weather Avoidance Fields
+   * Translates weather information into weather avoidance areas for integration into decision support tools (e.g., TFMS, TBFM)
+   * Provides Aviation Weather Display (AWD) of NextGen weather information for AT users
+
+Instead of pilots and controllers looking at different weather screens, there will be  standardized, filterable 4D weather data (latitude, longitude, altitude, and time) feeds into a single authoritative source so flights can be routed with pinpoint precision, for 
+Trajectory-Based Operations (TBO).
+
+FAA's Common Support Services–Weather (CSS-Wx) aims to reduce FAA cost by eliminating Data Silos lconsolidating legacy point-to-point weather feeds, enabling decommissioning of legacy weather dissemination and processor systems: WARP, WINS, FBWTG, CIWS, CDDS.
+
+System Wide Information Management (SWIM) provides automated, real-time sensor data streamed directly from commercial airliners, general aviation aircraft, and drones (measuring live winds, temperature, humidity, and eddy dissipation turbulence rates) to continuously correct forecast models in mid-flight. See https://ufs.epic.noaa.gov/ Unified Forecast System by NOAA's Earth Prediction Innovation Center (EPIC).
+
+https://aa.data.faa.gov/data/home.jsf
+The FAA portal to request access to FAA data and services.
+
+https://github.com/faa-swim is Java (JMS) for fns-client repo
+CAUTION: swim.faa.gov is inactive.
+
+https://fpaw.aero/
+FPAW brings together the aviation and meteorology communities to advance aviation weather guidance.
+
+Instead of rotating mechanical radar arms and dishes from WWII,
+<strong>Phased Array Radar (PAR)</strong> scans the sky electronically.
+
+See https://www.faa.gov/nextgen/NextGen-Final-Report-2025.pdf
+
+Rapid Refresh Forecast System (RRFS) by NOAA's National Weather Service replaces a patchwork of older regional models with a unified North American forecast system that updates hourly with higher spatial detail and lead times of 84 and 48 hours.
+
+
+## FAA SWIM
+
+The FAA's SWIFT (SWIM Industry-FAA TEAM) maintains 
+1. Read the <a target="_blank" href="https://support.swim.faa.gov/hc/en-us/article_attachments/21841227898516">user guide PDF</a>
+1. https://portal.swim.faa.gov/ = portal to request access
+1. Create SCDS (SWIM Cloud Distribution Service) subscriptions with agreements for provisioning
+   https://portal.swim.faa.gov/subscriptions/new
+   FAA's SWIM (System Wide Information Management) program provides to the public a one-stop shop, self-service portal public access to all things SWIM: Alphabetically:
+   * <a href="#ITWS">ITWS</a> storm & microburst text summaries
+   * NOTAM Distribution
+   * TBFM (Time-based Flow Management) 
+   * TFDM metering 
+   * TFMS
+   * STDDS (SWIM Terminal Data Distribution System) https://aa.data.faa.gov/data/service.jsf?uuid=8b1c1a98-1199-4eff-92f0-d4f7beba06b0">Airport Data</a>
+   * <a target="_blank" href="https://www.faa.gov/air_traffic/technology/swim/sfdps">SWIM Flight Data Publication Service (SFDPS)</a> provides en-route flight and related data
+
+   * Identity and Access Management (IAM)
+   * Enterprise Service Monitoring (ESM)
+   * Common Support Services - Flight Data (CSS-FD)
+   <br /><br />
+
+
+1. https://nsrr.faa.gov/ = NAS Service Registry and Repository (NSRR) registry of services
+   WSDL
+   * https://www.faa.gov/air_traffic/technology/swim
+
+The <a target="_blank" href="https://github.com/api-evangelist">API Evangelist</a> (in NYC)
+   * https://apis.io/providers/faa/ rates 54/100 https://www.faa.gov/
+
 
 
 <hr />
