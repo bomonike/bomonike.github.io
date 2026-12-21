@@ -1,7 +1,7 @@
 ---
 layout: post
-date: "2026-11-04"
-lastchange: "v233 aws-kiro3 @README.md"
+date: "2026-12-20"
+lastchange: "v234 alexa @README.md"
 url: https://bomonike.github.io/README
 file: "README"
 title: "README"
@@ -28,7 +28,7 @@ Topics alphabetically:
 1. <a target="_blank" href="https://bomonike.github.io/ai-glossary">ai-glossary</a>
 1. <a target="_blank" href="https://bomonike.github.io/ai-providers">ai-providers</a>
 1. <a target="_blank" href="https://bomonike.github.io/airgapped-local">airgapped-local</a>
-1. <a target="_blank" href="https://wilsonmar.github.io/alexa">Alexa</a>
+1. <a target="_blank" href="https://bomonike.github.io/alexa">Alexa</a>
 1. <a target="_blank" href="https://bomonike.github.io/algorithmic-complexity">algorithmic-complexity</a>
 1. <a target="_blank" href="https://bomonike.github.io/anthropic-certs">anthropic-certs</a>
 1. <a target="_blank" href="https://bomonike.github.io/anthropic-claude">anthropic-claude</a>
