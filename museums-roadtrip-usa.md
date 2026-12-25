@@ -1,7 +1,7 @@
 ---
 layout: post
-date: "2026-12-14"
-lastchange: "v039 oregon trail @museums-roadtrip-usa.md"
+date: "2026-12-24"
+lastchange: "v040 carhenge @museums-roadtrip-usa.md"
 url: "https://bomonike.github.io/museums-roadtrip-usa"
 file: "museums-roadtrip-usa"
 title: "Museums Roadtrip USA"
@@ -1987,6 +1987,7 @@ Minneapolis had the #19 rate of crime among all cities in the US (1,101/100,000 
 > <strong> Nebraska </strong>
 
 <ul>
+<li><a target="_blank" href="https://carhenge.com/">Carhenge</a>, Alliance, Nebraska</li>
 <li><a target="_blank" href="https://www.unl.edu/plains/gallery/gallery.html">Great Plains Art Collection at the University of Nebraska</a>, Lincoln</li>
 <li><a target="_blank" href="https://www.joslyn.org/">Joslyn Art Museum</a>, Omaha</li>
 <li><a target="_blank" href="https://monet.unk.edu/mona/">Museum of Nebraska Art at the University of Nebraska</a>, Kearney</li>
