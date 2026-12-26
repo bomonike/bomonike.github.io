@@ -1,7 +1,7 @@
 ---
 layout: post
-date: "2026-12-20"
-lastchange: "v234 alexa @README.md"
+date: "2026-12-25"
+lastchange: "v236 kiwix @README.md"
 url: https://bomonike.github.io/README
 file: "README"
 title: "README"
@@ -113,6 +113,7 @@ Topics alphabetically:
 
 1. <a target="_blank" href="https://bomonike.github.io/k6">k6</a>
 1. <a target="_blank" href="https://bomonike.github.io/kanban">kanban</a>
+1. <a target="_blank" href="https://bomonike.github.io/kiwix">kiwix</a>
 1. <a target="_blank" href="https://bomonike.github.io/kubernetes">kubernetes</a>
 
    <a name="L"></a>
@@ -205,6 +206,7 @@ Topics alphabetically:
 1. <a target="_blank" href="https://bomonike.github.io/skills">skills</a>
 1. <a target="_blank" href="https://bomonike.github.io/soc2">soc2</a>
 1. <a target="_blank" href="https://bomonike.github.io/software-dev">software-dev</a>
+1. <a target="_blank" href="https://bomonike.github.io/stt-tts">stt-tts (speech-to-text, text-to-speech)</a>
 
    <a name="T"></a>
    ### T
