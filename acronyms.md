@@ -1,7 +1,7 @@
 ---
 layout: post
-date: "2026-12-03"
-lastchange: "v116 FIPPs @acronyms.md"
+date: "2026-12-28"
+lastchange: "v117 JEPA @acronyms.md"
 url: https://bomonike.github.io/acronyms
 file: "acronyms"
 title: "Acronyms"
@@ -38,6 +38,7 @@ In his book The Upside of Irrationality, the Duke University behavioral scientis
 *	AC	=	Alternating Current	(as in electrical wall plugs)
 * ACE = Access Control Entries (determines which subjects - user accounts, host IP addresses, and so on - are allowed or denied access to the object and the privileges given)
 *	ACI	=	Azure Container Instance	(Microsoft)
+* AARS = Agentic AI Risk Score + CVSS = <a target="_blank" href="https://aivss.owasp.org/">AIVSS</a> / 2
 *	ACL	=	Access Control List	(defines CRUD permissions for an identity)
 *	ACM	=	AWS Certificate Manager (Amazon)
 *	ACR	=	Azure Container Registry	(substitute for GitHub within Microsoft Azure cloud)
@@ -739,6 +740,7 @@ In his book The Upside of Irrationality, the Duke University behavioral scientis
 * J2EE	=	Java Enterprise Edition
 *	JIT	=	Just-In-Time (access for Zero Trust)
 *	JEA	=	Just-Enough-Access (for Zero Trust)
+* JEPA = Joint Embedding Predictive Architecture (world models as alternative to LLMs from Yan LeCun at Advanced Machine Intelligence)
 * JND = Just Noticeable Difference (The minimum amount of change or difference required for a change to be perceptible to the human eye)
 *	JOSE	=	Javascript Object Signing and Encryption (standard)
 *	JSON	=	JavaScript Notation	(data format)
@@ -859,6 +861,7 @@ In his book The Upside of Irrationality, the Duke University behavioral scientis
 * MLDR = Machine Learning Detection and Response
 *	MLM	=	Masked Language Model (such as BERT for Natural Language Processing)
 * MLLP = Minimal Lower Layer Protocol (the leading and trailing delimiter HL7v2 healthcare data is transmitted using TCP/IP within VPNs)
+* MLX = (Apple doesn't give it an official acronym expansion) - Apple's "array framework" open-source by Apple's machine learning research team to take full advantage of Apple silicon's unified memory (so the CPU and GPU share data without copying it back and forth), a lightweight, native foundation for running and fine-tuning local AI models—and it also offers Linux CPU and CUDA backends.
 * MMU = Memory Management Unit (to manage VM memory)
 *	MNC	=	Multi-National Corporation
 * MNO = Mobile Network Operator (ATT, Verizon, T-Mobile)
