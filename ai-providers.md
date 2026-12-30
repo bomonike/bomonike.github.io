@@ -1,7 +1,7 @@
 ---
 layout: post
-date: "2026-10-08"
-lastchange: "v048 apple fm @ai-providers.md"
+date: "2026-12-30"
+lastchange: "v049 gemma @ai-providers.md"
 url: "https://bomonike.github.io/ai-providers"
 file: "ai-providers"
 title: "AI Providers"
@@ -39,7 +39,7 @@ toward a "winner take all" dominance.
 <tr valign="top"><td>-</td><td>FAL</td><td>-</td></tr>
 <tr valign="top"><td>US</td><td><a target="_blank" href="#Fireworks.ai">Fireworks.ai</a></td><td>KwaiKAT-Coder</td></tr>
 <tr valign="top"><td>-</td><td>Florian</td><td><a target="_blank" href="https://open.substack.com/pub/robotic/p/latest-open-artifacts-14-nvidias">Parakeet 3</a></td><td> speech-to-text</td></tr>
-<tr valign="top"><td>US</td><td>Google</td><td>Gemini</td><td><a target="_blank" href="https://www.youtube.com/watch?v=nov9uoIQt6g&pp=ugUEEgJlbg%3D%3D">Remy, Antigravity IDE</a></td></tr>
+<tr valign="top"><td>US</td><td>Google</td><td>Gemini public, Gemma local</td><td><a target="_blank" href="https://www.youtube.com/watch?v=nov9uoIQt6g&pp=ugUEEgJlbg%3D%3D">Remy, Antigravity IDE</a></td></tr>
 <tr valign="top"><td>US</td><td>IBM</td><td>granite</td></tr>
 <tr valign="top"><td>-</td><td>Jina</td><td>-</td></tr>
 <tr valign="top"><td>US</td><td>Proton</td><td>Lumo</td></tr>
@@ -68,6 +68,7 @@ toward a "winner take all" dominance.
 Andromeda commodity futures market
 
 Devstral
+
 
 
 <a href="Clients"></a>
