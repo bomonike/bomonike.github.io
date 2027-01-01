@@ -1,7 +1,7 @@
 ---
 layout: post
-date: "2026-12-28"
-lastchange: "v117 JEPA @acronyms.md"
+date: "2027-01-01"
+lastchange: "v118 ES2022 @acronyms.md"
 url: https://bomonike.github.io/acronyms
 file: "acronyms"
 title: "Acronyms"
@@ -486,6 +486,7 @@ In his book The Upside of Irrationality, the Duke University behavioral scientis
 *	EPSS	=	Exploit Prediction Scoring System (to predict the likelihood of a vulnerability being exploited)
 *	ERM	=	Enterprise Risk Management
 *	ERP	=	Enterprise Resource Planning	(SAP does this)
+* ES2022 = ECMAScript 2022 (aks ES13, the 13th edition of the JavaScript language specification, finalized in June 2022)
 * eSRAM = embedded Static Random-Access Memory (TSMC memory coupled with the GPU of Microsoft Xbox One gaming console's architecture)
 * ESNI = Encrypted Server Name Indication (with TLS 1.3)
 * ESPR = Ecodesign for Sustainable Product Regulation (EU)
